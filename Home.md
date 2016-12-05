@@ -6,7 +6,7 @@ We enjoy gardening and see the value of growing ones own food and medicine witho
 
 **The problem:** Food and medicine with pesticides, busy schedules, lack of gardening space in urban environments.
 
-**The solution: ** Web connected automation that simplifies and optimizes growing organic food.  The data collected can be used to asses and improve growing methods.  This data can be collectively shared among other users of the system rapidly increasing knowledge of best practices and pushing the boundaries of what can be grown in small urban spaces.
+**The solution:**  Web connected automation that simplifies and optimizes growing organic food.  The data collected can be used to asses and improve growing methods.  This data can be collectively shared among other users of the system rapidly increasing knowledge of best practices and pushing the boundaries of what can be grown in small urban spaces.
 
 **The Team:**  Jesse Boyd, Taylor Pokoj, Bridgette Huneke, Brooke Hurford, Cynthia Kwok and Chris Burton.
 
