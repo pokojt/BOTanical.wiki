@@ -1,6 +1,6 @@
 Welcome to the BOTanical wiki!
 
-This project was hatched from a small team of 6 developers at the Women Who Code IOT Hackathon in downtown Portland, Oregon.
+This project was hatched from a small team of 6 developers at the Women Who Code IOT Hackathon in downtown Portland, Oregon December 3-5, 2016.
 
 We enjoy gardening and see the value of growing ones own food and medicine without pesticides and total freshness not possible with remotely shipped food.
 
